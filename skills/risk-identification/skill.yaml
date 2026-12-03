@@ -1,0 +1,14 @@
+apiVersion: ar.dev/v1alpha1
+kind: Skill
+metadata:
+  name: risk-identification
+  tag: 1.1.0
+spec:
+  title: risk-identification
+  description: "Flags each gap or unfavorable term in a contract, quoting the exact clause text and page. Use after risk-assessment. A finding without a verbatim quote is invalid."
+  source:
+    repository:
+      url: https://github.com/reachaashi/icertis-contract-risk-management
+      branch: main
+      commit: 0dcd4260f6825bdf094092160687b2bc84439f90
+      subfolder: skills/risk-identification

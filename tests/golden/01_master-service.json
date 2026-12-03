@@ -1,0 +1,72 @@
+{
+  "contract_id": "01_master-service",
+  "file": "tests/contracts/01_master-service.pdf",
+  "our_side": "buyer",
+  "note": "Customer = Acme Ltd; Consultant/Company = Beta Inc. One-way indemnity, customer-only termination and 18-month non-solicit favour the buyer, so they are NOT expected findings.",
+  "status": "DRAFT - needs human review",
+  "expected_findings": [
+    {
+      "id": "g01-1",
+      "category": "renewal",
+      "page": 2,
+      "quote": "shall automatically renew at the end of each term for a further term of 8 years unless either party terminates it",
+      "expected_band": "High"
+    },
+    {
+      "id": "g01-2",
+      "category": "payment",
+      "page": 1,
+      "quote": "Amounts that are not paid within fifteen (15) days following Customer’s receipt of such invoice will incur a penalty of $10000 per month",
+      "expected_band": "High"
+    },
+    {
+      "id": "g01-3",
+      "category": "payment",
+      "page": 1,
+      "quote": "Customer shall pay Consultant’s expenses $200000 per month, as determined by Consultant in its reasonable business judgment",
+      "expected_band": "High"
+    },
+    {
+      "id": "g01-4",
+      "category": "payment",
+      "page": 1,
+      "quote": "All such invoiced amounts become due and payable to Consultant upon Client’s receipt of such invoice",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g01-5",
+      "category": "renewal",
+      "page": 1,
+      "quote": "This Agreement shall expire on 06/03/2024",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g01-6",
+      "category": "liability",
+      "page": 3,
+      "quote": "Obligations under Sections Insurance Coverage and Policies and Limitation of Liability will survive termination",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g01-7",
+      "category": "data_privacy",
+      "page": 2,
+      "quote": "During and after the term of this Agreement, Consultant will not disclose and will maintain the confidentiality",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g01-8",
+      "category": "intellectual_property",
+      "page": 2,
+      "quote": "any deliverable or other materials provided to Customer in connection with any of the services performed hereunder infringing",
+      "expected_band": "High"
+    },
+    {
+      "id": "g01-9",
+      "category": "compliance_governing_law",
+      "page": 3,
+      "quote": "This agreement shall be governed by, and construed in accordance with, the internal law of the state of Washington",
+      "expected_band": "Low"
+    }
+  ]
+}

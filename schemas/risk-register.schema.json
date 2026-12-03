@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "risk-register",
+  "type": "object",
+  "required": [
+    "contract_id",
+    "our_side",
+    "findings"
+  ],
+  "properties": {
+    "contract_id": {
+      "type": "string"
+    },
+    "our_side": {
+      "enum": [
+        "buyer",
+        "supplier"
+      ]
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "category",
+          "quote",
+          "page",
+          "why_risk",
+          "likelihood",
+          "impact",
+          "score",
+          "band"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "category": {
+            "enum": [
+              "liability",
+              "indemnity",
+              "termination",
+              "renewal",
+              "payment",
+              "intellectual_property",
+              "data_privacy",
+              "compliance_governing_law",
+              "contractual_consistency"
+            ]
+          },
+          "evidence_type": {
+            "enum": [
+              "clause",
+              "absence"
+            ]
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "why_risk": {
+            "type": "string",
+            "minLength": 1
+          },
+          "likelihood": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "impact": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "score": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25
+          },
+          "band": {
+            "enum": [
+              "High",
+              "Medium",
+              "Low"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

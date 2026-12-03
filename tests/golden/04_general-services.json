@@ -1,0 +1,58 @@
+{
+  "contract_id": "04_general-services",
+  "file": "tests/contracts/04_general-services.pdf",
+  "our_side": "buyer",
+  "note": "Party B (pays) = buyer; Party A provides services. Non-compete, assignment and change-of-control issues are outside the 8-category framework (open question for mentor).",
+  "status": "DRAFT - needs human review",
+  "expected_findings": [
+    {
+      "id": "g04-1",
+      "category": "termination",
+      "page": 2,
+      "quote": "Party A reserves the right to terminate this Agreement for convenience upon providing 90 (ninety) days'",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g04-2",
+      "category": "payment",
+      "page": 3,
+      "quote": "Party A may charge interest at a rate of 1% per month",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g04-3",
+      "category": "termination",
+      "page": 3,
+      "quote": "The breaching party shall have 10 (ten) days",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g04-4",
+      "category": "intellectual_property",
+      "page": 1,
+      "quote": "The scope of services includes the design, development, testing, and ongoing support of a custom software solution",
+      "expected_band": "High"
+    },
+    {
+      "id": "g04-5",
+      "category": "indemnity",
+      "page": 2,
+      "quote": "Party A shall indemnify and hold harmless Party B from any claims arising out of breach of this warranty",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g04-6",
+      "category": "data_privacy",
+      "page": 3,
+      "quote": "Each party shall notify the other party of any data breach involving personal or confidential information within 5 (five) days of discovery",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g04-7",
+      "category": "compliance_governing_law",
+      "page": 2,
+      "quote": "in accordance with the laws of New York",
+      "expected_band": "Low"
+    }
+  ]
+}

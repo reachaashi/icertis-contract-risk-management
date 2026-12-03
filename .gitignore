@@ -1,0 +1,14 @@
+.env
+*.env
+!.env.example
+__pycache__/
+.venv/
+venv/
+node_modules/
+outputs/*
+!outputs/.gitkeep
+# Sample contracts in tests/contracts are public/synthetic and ARE committed.
+# Never commit real customer or confidential contracts.
+
+# local caches
+.cache/

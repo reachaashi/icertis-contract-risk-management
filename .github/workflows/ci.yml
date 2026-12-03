@@ -1,0 +1,57 @@
+name: ci
+
+# Skill lifecycle gate: Check (validate + scan) and Test, on every pull request.
+# Merging the PR is the approval step; tagging a release is the version step.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: validate SKILL.md and schemas
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml jsonschema
+      - run: python scripts/validate_skills.py
+
+  scan:
+    name: Cisco Skill Scanner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Pinned so scans are repeatable. Bump deliberately in a PR.
+      - run: pip install "cisco-ai-skill-scanner==2.3.2"
+      - name: Scan all skills (fails the build on HIGH or CRITICAL findings)
+        run: skill-scanner scan-all skills --recursive --check-overlap --policy balanced --fail-on-severity high --format table
+      - name: SARIF report
+        if: always()
+        run: skill-scanner scan-all skills --recursive --policy balanced --format sarif --output skill-scan.sarif
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: skill-scan-sarif
+          path: skill-scan.sarif
+
+  test:
+    name: tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest pyyaml jsonschema pymupdf
+      - run: pytest -q tests
+      - name: Golden quotes appear verbatim in the sample contracts
+        run: python scripts/check_golden.py

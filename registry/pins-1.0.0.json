@@ -1,0 +1,10 @@
+{
+  "contract-intake": "1.0.0",
+  "clause-extraction": "1.0.0",
+  "risk-assessment": "1.0.0",
+  "risk-identification": "1.0.0",
+  "risk-scoring": "1.0.0",
+  "risk-mitigation": "1.0.0",
+  "portfolio-rollup": "1.0.0",
+  "presentation": "1.0.0"
+}

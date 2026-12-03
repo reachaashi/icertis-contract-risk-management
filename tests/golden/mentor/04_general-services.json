@@ -1,0 +1,28 @@
+{
+  "contract_id": "04_general-services",
+  "file": "tests/contracts/04_general-services.pdf",
+  "source": "mentor-provided golden answer (see 04_general-services.md)",
+  "note": "Assessment-style golden: each item is a question with a verdict. expected_status uses the skill vocabulary: meets | deviates | missing. 'risk_to_find' lists the facts a good finding must surface. Row 10 was truncated in the paste.",
+  "items": [
+    {"n": 1, "category": "liability", "expected_status": "deviates",
+     "risk_to_find": ["cap = total amount paid under the agreement (Sec 16)", "cap does NOT apply to confidentiality or indemnity breaches, so those can be unlimited"]},
+    {"n": 2, "category": "indemnity", "expected_status": "deviates",
+     "risk_to_find": ["indemnity is one-way, Party A to Party B only (Sec 7)", "limited to breach of the workmanlike-services warranty", "no reciprocal indemnity, no general third-party / negligence coverage"]},
+    {"n": 3, "category": "termination", "expected_status": "deviates",
+     "risk_to_find": ["inconsistent notice periods: 60 days (Sec 3) vs Party A 90-day convenience right vs Sec 21 90 days", "10-day cure period (Sec 9/20)", "ambiguity about which termination process applies"]},
+    {"n": 4, "category": "renewal", "expected_status": "meets",
+     "risk_to_find": ["renewal only by mutual agreement with 60 days notice (Sec 12)", "no automatic renewal (so NOT a risk)"]},
+    {"n": 5, "category": "payment", "expected_status": "deviates",
+     "risk_to_find": ["value $100,000, payment within 30 days", "late interest 1% per month", "liquidated damages 5% of contract value", "no explanation of how liquidated damages are calculated or whether cumulative with other remedies"]},
+    {"n": 6, "category": "intellectual_property", "expected_status": "missing",
+     "risk_to_find": ["custom software development but no IP ownership, source-code rights, licensing or deliverable ownership defined"]},
+    {"n": 7, "category": "data_privacy", "expected_status": "deviates",
+     "risk_to_find": ["data breach notice within 5 days (Sec 15) exists", "no comprehensive security requirements, controls or incident-response detail"]},
+    {"n": 8, "category": "compliance_governing_law", "expected_status": "meets",
+     "risk_to_find": ["New York law, exclusive New York courts (Sec 4)", "no anti-bribery / anti-corruption / regulatory compliance obligations"]},
+    {"n": 9, "category": "indemnity", "expected_status": "deviates",
+     "risk_to_find": ["no claim-notification procedure", "no control of defence or settlement approval", "no indemnification exceptions defined"]},
+    {"n": 10, "category": "contractual_consistency", "expected_status": "deviates",
+     "risk_to_find": ["signatories (Jane Doe, Michael Smith) vs named contacts", "effective date 1 Aug 2024 vs execution date 20 Jul 2024", "Party B signing date left as placeholder", "Party A address in signature block differs from its initial address (row truncated in paste)"]}
+  ]
+}

@@ -1,0 +1,14 @@
+apiVersion: ar.dev/v1alpha1
+kind: Skill
+metadata:
+  name: presentation
+  tag: 1.0.0
+spec:
+  title: presentation
+  description: "Builds a 5 to 7 slide executive deck on contract risk in the Icertis brand template. Use at the end, only from an approved portfolio summary."
+  source:
+    repository:
+      url: https://github.com/reachaashi/icertis-contract-risk-management
+      branch: main
+      commit: 87da1578eae300f4cec3e3a32ff7ce5c513e641a
+      subfolder: skills/presentation

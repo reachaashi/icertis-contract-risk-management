@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "clause-list",
+  "type": "object",
+  "required": [
+    "contract_id",
+    "clauses"
+  ],
+  "properties": {
+    "contract_id": {
+      "type": "string"
+    },
+    "clauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "text",
+          "page"
+        ],
+        "properties": {
+          "category": {
+            "enum": [
+              "liability",
+              "indemnity",
+              "termination",
+              "renewal",
+              "payment",
+              "intellectual_property",
+              "data_privacy",
+              "compliance_governing_law",
+              "contractual_consistency"
+            ]
+          },
+          "heading": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  }
+}

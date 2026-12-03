@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "contract-profile",
+  "type": "object",
+  "required": [
+    "contract_id",
+    "file_name",
+    "parties",
+    "contract_type",
+    "our_side"
+  ],
+  "properties": {
+    "contract_id": {
+      "type": "string"
+    },
+    "file_name": {
+      "type": "string"
+    },
+    "parties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "effective_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "term": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "value": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "contract_type": {
+      "type": "string"
+    },
+    "our_side": {
+      "enum": [
+        "buyer",
+        "supplier"
+      ]
+    },
+    "page_count": {
+      "type": "integer"
+    }
+  }
+}

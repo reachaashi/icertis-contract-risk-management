@@ -1,0 +1,58 @@
+{
+  "contract_id": "02_neotech-systems-service",
+  "file": "tests/contracts/02_neotech-systems-service.pdf",
+  "our_side": "buyer",
+  "note": "Client = Everest Systems Inc. Template errors (names Accenture, Icertis) are themselves findings.",
+  "status": "DRAFT - needs human review",
+  "expected_findings": [
+    {
+      "id": "g02-1",
+      "category": "data_privacy",
+      "page": 2,
+      "quote": "The term Information will not, however, include any information that identifies or directly relates to natural persons",
+      "expected_band": "High"
+    },
+    {
+      "id": "g02-2",
+      "category": "intellectual_property",
+      "page": 2,
+      "quote": "(c) developed by Accenture, or (d) licensed to Accenture by third parties and used in the Services",
+      "expected_band": "High"
+    },
+    {
+      "id": "g02-3",
+      "category": "liability",
+      "page": 2,
+      "quote": "Accenture shall be excused from failure to perform any affected obligations under the Agreement",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g02-4",
+      "category": "payment",
+      "page": 1,
+      "quote": "Client shall make payment in full, without set off or deduction, within 30 days of date of invoice",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g02-5",
+      "category": "renewal",
+      "page": 1,
+      "quote": "The Contract Start Date is May 5, 2027, and the Contract End Date is August 20, 2031. The Agreement is Effective from September 10, 2027, and will Expire on March 15, 2033",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g02-6",
+      "category": "compliance_governing_law",
+      "page": 1,
+      "quote": "legally binding in California, USA",
+      "expected_band": "Medium"
+    },
+    {
+      "id": "g02-7",
+      "category": "liability",
+      "page": 3,
+      "quote": "total fees received by Accenture or payable by Icertis under the Agreement",
+      "expected_band": "Medium"
+    }
+  ]
+}

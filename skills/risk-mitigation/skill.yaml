@@ -1,0 +1,14 @@
+apiVersion: ar.dev/v1alpha1
+kind: Skill
+metadata:
+  name: risk-mitigation
+  tag: 1.0.0
+spec:
+  title: risk-mitigation
+  description: "Recommends one action per risk: redline wording, fallback position, escalation or accept with reason, plus an owner role and suggested clause wording. Use after the risk register is scored."
+  source:
+    repository:
+      url: https://github.com/reachaashi/icertis-contract-risk-management
+      branch: main
+      commit: 87da1578eae300f4cec3e3a32ff7ce5c513e641a
+      subfolder: skills/risk-mitigation

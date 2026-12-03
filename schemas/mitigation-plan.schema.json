@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "mitigation-plan",
+  "type": "object",
+  "required": [
+    "contract_id",
+    "mitigations"
+  ],
+  "properties": {
+    "contract_id": {
+      "type": "string"
+    },
+    "mitigations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "finding_id",
+          "action",
+          "owner_role",
+          "suggested_wording"
+        ],
+        "properties": {
+          "finding_id": {
+            "type": "string"
+          },
+          "action": {
+            "enum": [
+              "redline",
+              "fallback",
+              "escalate",
+              "accept"
+            ]
+          },
+          "owner_role": {
+            "type": "string"
+          },
+          "suggested_wording": {
+            "type": "string"
+          },
+          "accept_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

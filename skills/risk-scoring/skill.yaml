@@ -1,0 +1,14 @@
+apiVersion: ar.dev/v1alpha1
+kind: Skill
+metadata:
+  name: risk-scoring
+  tag: 1.0.0
+spec:
+  title: risk-scoring
+  description: "Scores each risk finding on likelihood and impact (1 to 5 each) and bands it High, Medium or Low. Use after risk-identification to produce the scored risk register."
+  source:
+    repository:
+      url: https://github.com/reachaashi/icertis-contract-risk-management
+      branch: main
+      commit: 87da1578eae300f4cec3e3a32ff7ce5c513e641a
+      subfolder: skills/risk-scoring
